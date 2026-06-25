@@ -1,0 +1,4 @@
+Il progetto Concessionario è stato sviluppato con Java, Spring Boot, Angular, Bootstrap e MySQL.
+Il programma Java standard calcola il prezzo medio e individua l’automobile meno cara, più cara e più recente.
+Il backend espone semplici metodi GET, mentre Angular mostra le categorie e un massimo di quattro card.
+Il funzionamento è stato verificato controllando il database, gli endpoint REST e la visualizzazione nel browser.

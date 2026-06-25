@@ -1,0 +1,50 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+  <h2 class="mb-0">
+    {{ categoria === 'Tutti' ? 'Tutti le automobili' : categoria }}
+  </h2>
+
+  <button class="btn btn-secondary" (click)="tornaIndietro()">
+    Torna alle categorie
+  </button>
+
+</div>
+
+<div *ngIf="elementiFiltrati.length === 0" class="alert alert-warning">
+  Nessun elemento presente.
+</div>
+
+<div class="row g-4">
+
+  <div *ngFor="let elemento of elementiFiltrati"
+       class="col-12 col-md-6 col-lg-3">
+
+    <div class="card h-100 shadow-sm">
+
+      <img
+        [src]="elemento.immagine"
+        class="card-img-top"
+        [alt]="elemento.nome">
+
+      <div class="card-body">
+
+        <h5 class="card-title">
+          {{ elemento.nome }}
+        </h5>
+
+        <p class="card-text mb-1">
+          Categoria: {{ elemento.categoria }}
+        </p>
+
+        <p class="card-text">
+         {{ elemento.descrizione }}
+        </p>
+
+        <p class="card-text fw-bold text-primary">
+          € {{ elemento.prezzo | number:'1.2-2' }}
+        </p>
+
+      </div>
+    </div>
+  </div>
+</div>
